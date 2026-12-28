@@ -1,0 +1,5 @@
+{
+  "framework": null,
+  "rewrites": [{ "source": "/api/(.*)", "destination": "/api/index" }],
+  "functions": { "api/index.js": { "includeFiles": "schema.sql" } }
+}
