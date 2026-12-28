@@ -15,7 +15,7 @@ CREATE TABLE IF NOT EXISTS members (
 
 -- 대여
 CREATE TABLE IF NOT EXISTS rentals (
-  id        INTEGER PRIMARY KEY,
+  id        INTEGER PRIMARY KEY AUTOINCREMENT, -- 취소한 번호는 다시 쓰지 않는다
   item_id   INTEGER NOT NULL REFERENCES items(id),
   member_id INTEGER NOT NULL REFERENCES members(id),
   date      TEXT    NOT NULL,
